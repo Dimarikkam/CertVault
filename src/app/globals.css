@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer base {
+  :root {
+    --background: 225 100% 95%; /* Light Blue (#E6EDFF) */
+    --foreground: 225 40% 10%; /* Dark Blue-Gray */
+    --card: 0 0% 100%;
+    --card-foreground: 225 40% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 225 40% 10%;
+    --primary: 225 100% 58%; /* Dark Blue (#2962FF) */
+    --primary-foreground: 0 0% 98%;
+    --secondary: 225 60% 90%;
+    --secondary-foreground: 225 40% 10%;
+    --muted: 225 60% 92%;
+    --muted-foreground: 225 40% 45.1%;
+    --accent: 174 60% 37%; /* Teal (#26A69A) */
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 24 9.8% 10%;
+    --border: 225 50% 88%;
+    --input: 225 50% 88%;
+    --ring: 225 100% 58%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.5rem;
+    
+    /* Sidebar specific colors for better contrast with the new theme */
+    --sidebar-background: 225 40% 15%; /* Darker Blue */
+    --sidebar-foreground: 225 20% 80%; /* Light grayish blue for text */
+    --sidebar-primary: 225 100% 58%; /* Same as main primary */
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 225 40% 25%; /* Slightly lighter blue for hover */
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 225 40% 20%;
+    --sidebar-ring: 225 100% 58%;
+  }
+  .dark {
+    --background: 225 15% 10%;
+    --foreground: 225 15% 85%;
+    --card: 225 15% 12%;
+    --card-foreground: 225 15% 85%;
+    --popover: 225 15% 10%;
+    --popover-foreground: 225 15% 85%;
+    --primary: 225 100% 58%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 225 15% 17%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 225 15% 17%;
+    --muted-foreground: 225 15% 60%;
+    --accent: 174 60% 37%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 98%;
+    --border: 225 15% 17%;
+    --input: 225 15% 17%;
+    --ring: 225 100% 58%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+
+    --sidebar-background: 225 15% 10%;
+    --sidebar-foreground: 225 15% 85%;
+    --sidebar-primary: 225 100% 58%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 225 15% 17%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 225 15% 17%;
+    --sidebar-ring: 225 100% 58%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
