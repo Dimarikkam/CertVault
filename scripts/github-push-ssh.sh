@@ -5,8 +5,8 @@
 
 set -euo pipefail
 
-GITHUB_USER="${1:-}"
-REPO_NAME="${2:-certvault}"
+GITHUB_USER="${1:-Dimarikkam}"
+REPO_NAME="${2:-CertVault}"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 
 if [[ -z "$GITHUB_USER" ]]; then
